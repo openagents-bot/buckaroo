@@ -95,3 +95,5 @@ Your ``transform`` function can still be simple, as is your ``transform_to_py`` 
         @staticmethod 
         def transform_to_py(df, col, arg1, arg2, arg3):
             return "    something_complex(df, '%s', %r, %r, %r)" % (col, arg1, arg2, arg3)
+
+Demo of the new-links check, to be removed: https://httpbin.org/status/429
